@@ -21,8 +21,8 @@
   </script>
   <style>body{margin:0}html:not(.assentou) .botao,html:not(.assentou) .nav a{transition:none!important}.js .loader [data-passo]{visibility:hidden}.loader__passo span:not(:first-child){display:none}</style>
   <link rel="preload" as="image" href="./img/burger.webp" fetchpriority="high">
-  <script type="module" crossorigin src="./assets/index-DvToUPIb.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CCN7IrmY.css">
+  <script type="module" crossorigin src="./assets/index-D6p58maO.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BFryy83p.css">
 </head>
 <body>
   <!-- Abertura (src/motion/loader.js), gerada por fonte/desenhos.mjs: cada parte com data-passo entra na ordem, do jeito de
@@ -146,10 +146,25 @@
   </div>
 </section>
 
+    <section class="panorama" aria-label="A fachada do Colina">
+  <div class="panorama__palco">
+    <div class="panorama__trilho">
+      <img class="panorama__foto" src="./img/fachada.webp" alt="Fachada do Colina à noite, com letreiro iluminado, luminárias de palha e mesas na varanda" width="1672" height="941" loading="lazy" />
+      <p class="panorama__nota" style="--x: 10%; --y: 43%">O endereço<br /><b>Anexo ao posto PP4</b></p>
+      <p class="panorama__nota" style="--x: 45%; --y: 38%">A chapa<br /><b>Das 17h às 23h30</b></p>
+      <p class="panorama__nota" style="--x: 72%; --y: 41%">A varanda<br /><b>Mesa do lado de fora</b></p>
+    </div>
+    <div class="panorama__titulo">
+      <h2 data-fit="0.8">Chega mais!</h2>
+      <p class="panorama__legenda">Chapa quente, cerveja gelada e mesa na varanda. Todo dia, em Primavera.</p>
+    </div>
+  </div>
+</section>
+
     <section class="cardapio" id="cardapio" aria-label="Cardápio">
   <div class="cardapio__palco">
     <h2 class="cardapio__palavra" data-fit="0.9">BURGER</h2>
-    <div class="cardapio__fila">
+    <div class="cardapio__fila" tabindex="0" role="region" aria-label="Pratos do cardápio, role para os lados">
       <article class="prato prato--papel">
         <span class="prato__selo">Leva o nome</span>
         <img src="./img/cardapio/colina-bacon.webp" alt="Colina Bacon" width="640" height="640" loading="lazy" />
@@ -209,7 +224,11 @@
         <p class="prato__info">Entrada</p>
       </article>
     </div>
-    <a class="botao botao--acento cardapio__botao" href="https://colinamenu.menudino.com" target="_blank" rel="noopener">Pedir no cardápio digital</a>
+    <div class="cardapio__pe">
+      <button class="cardapio__seta" type="button" data-anda="-1" aria-label="Pratos anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8" /></svg></button>
+      <a class="botao botao--acento" href="https://colinamenu.menudino.com" target="_blank" rel="noopener">Pedir no cardápio digital</a>
+      <button class="cardapio__seta" type="button" data-anda="1" aria-label="Próximos pratos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8" /></svg></button>
+    </div>
   </div>
 </section>
 
